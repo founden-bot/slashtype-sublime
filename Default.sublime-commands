@@ -1,0 +1,47 @@
+[
+  {
+    "caption": "Slashtype: Expand /keyword at Caret",
+    "command": "slashtype_expand_at_caret"
+  },
+  {
+    "caption": "Slashtype: Insert Snippet",
+    "command": "slashtype_insert_snippet"
+  },
+  {
+    "caption": "Slashtype: Save Selection or New Snippet",
+    "command": "slashtype_save_snippet"
+  },
+  {
+    "caption": "Slashtype: Sync Library Now",
+    "command": "slashtype_sync_library"
+  },
+  {
+    "caption": "Slashtype: Connect Cloud Library",
+    "command": "slashtype_connect_library"
+  },
+  {
+    "caption": "Slashtype: Disconnect Cloud Library",
+    "command": "slashtype_disconnect_library"
+  },
+  {
+    "caption": "Slashtype: Open Web Library",
+    "command": "slashtype_open_library"
+  },
+  {
+    "caption": "Preferences: Slashtype Settings",
+    "command": "edit_settings",
+    "args": {
+      "base_file": "${packages}/Slashtype/Slashtype.sublime-settings",
+      "default": "{\n\t$0\n}\n"
+    }
+  },
+  {
+    "caption": "Preferences: Slashtype Key Bindings",
+    "command": "edit_settings",
+    "args": {
+      "base_file": "${packages}/Slashtype/Example.sublime-keymap",
+      "user_file": "${packages}/User/Default (${platform}).sublime-keymap",
+      "default": "[\n\t$0\n]\n"
+    }
+  }
+]
