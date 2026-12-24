@@ -1,0 +1,5 @@
+[
+  // Copy any binding you want into the right-hand user keymap pane.
+  // { "keys": ["ctrl+alt+/"], "command": "slashtype_expand_at_caret" },
+  // { "keys": ["ctrl+alt+s"], "command": "slashtype_insert_snippet" }
+]
