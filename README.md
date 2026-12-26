@@ -52,3 +52,9 @@ One Slashtype library ($39 once for up to 5 computers, or $240/year flat for 25-
 - **1-click browser snippet importer (100% local, zero upload):** https://slashtype.co/import-snippets
 - **January 2027 team renewal calculator:** https://slashtype.co/savings-calculator
 - **Pricing:** Free for 20 snippets on 1 computer · **$39 once for life** (up to 5 Mac/Windows computers) · **$99/yr flat Team Starter** (up to 10 computers through 31 March 2027) · **$240/yr flat Team** (up to 25 computers).
+
+### Localized Guides (日本語 · 한국어 · Deutsch · Français · Español · Nederlands)
+
+- **日本語:** [PhraseExpress代替](https://slashtype.co/ja/phraseexpress-alternative?utm_source=github-slashtype-sublime) · [Text Blaze代替](https://slashtype.co/ja/text-blaze-alternative?utm_source=github-slashtype-sublime) · [TextExpander代替](https://slashtype.co/ja/textexpander-mac?utm_source=github-slashtype-sublime)
+- **한국어:** [TextExpander 대안](https://slashtype.co/ko/textexpander-alternative-mac?utm_source=github-slashtype-sublime) · [Windows 상용구 입력기](https://slashtype.co/ko/windows-text-expander?utm_source=github-slashtype-sublime)
+- **Europe:** [DE Text Blaze](https://slashtype.co/de/text-blaze-alternative?utm_source=github-slashtype-sublime) · [FR PhraseExpress](https://slashtype.co/fr/alternative-phraseexpress?utm_source=github-slashtype-sublime) · [ES PhraseExpress](https://slashtype.co/es/alternativa-phraseexpress?utm_source=github-slashtype-sublime) · [NL PhraseExpress](https://slashtype.co/nl/phraseexpress-alternatief?utm_source=github-slashtype-sublime)
